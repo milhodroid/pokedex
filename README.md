@@ -1,2 +1,2 @@
 # pokedex
-Uma pokedéx simples consumindo a pokéapi
+Uma pokédex simples consumindo a pokéapi
